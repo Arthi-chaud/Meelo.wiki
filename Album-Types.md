@@ -1,5 +1,3 @@
-# Album Types
-
 In Music Apps, we usually call any song container an *Album*. While this is technically incorrect, many music streaming services categorizes these *Albums* in sub-categories: Albums, Singles, Live, Compilations, etc.
 
 ## Available Types
