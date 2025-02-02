@@ -1,0 +1,11 @@
+- Setup
+  - [TLDR](https://github.com/Arthi-chaud/Meelo/wiki/TLDR)
+  - [Requirements](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Requirements)
+  - [Settings](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Settings)
+  - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Providers)
+  - [Start](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Start)
+  - [Create a Library](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Create-Library)
+- Misc
+  - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
+  - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
+  - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
