@@ -1,4 +1,4 @@
-# Create a configuration folder
+# Configuration folder
 
 Meelo is runnable through a Docker container. But it needs a way to be parameterized and persist some data.
 
@@ -6,7 +6,11 @@ Therefore, it is recommended that you create a dedicated folder on your computer
 
 For the sake of clarity, in this documentation, we'll refer to this folder as `Meelo`.
 
-# Prepare your settings
+# `.env`
+
+In your `Meelo` directory, copy this [`.env.example`](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/.env.example) as `.env` and fill the variables
+
+# `settings.json`
 
 In your `Meelo` folder, download and fill [this `settings.json` file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/settings.json)
 
