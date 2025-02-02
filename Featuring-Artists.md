@@ -1,6 +1,4 @@
-# Featuring Artists Management
-
-Meelo is now able to parse and recognize featuring artists on a song, based on:
+Meelo is able to parse and recognize featuring artists on a song, based on:
 
 - Its name
 - Its artist field (from the metadata)
