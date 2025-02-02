@@ -1,26 +1,28 @@
-# Configuration folder
-
 Meelo is runnable through a Docker container. But it needs a way to be parameterized and persist some data.
 
 Therefore, it is recommended that you create a dedicated folder on your computer for Meelo.
 
 For the sake of clarity, in this documentation, we'll refer to this folder as `Meelo`.
 
-# `docker-compose.yml`
+## Configuration files
 
-In your `Meelo` folder, copy this [docker-compose file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/docker-compose.prod.yml) as `docker-compose.yml`. It can be used as-is.
+You need to download the following files:
 
-Additionally, you should copy [nginx configuration file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/nginx.conf.template) as is in your `Meelo` folder. 
+- [docker-compose.yml](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/docker-compose.prod.yml)
+  - Save it as `docker-compose.yml`
+  - You should not have to change it
+- [nginx configuration file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/nginx.conf.template)
+  - Save it as-is in the `Meelo` folder
+- [`.env`](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/.env.example)
+  - Save it as `.env` in the same directory as the `docker-compose.yml` file 
+  - Fill in the empty variables
+- [`settings.json`](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/settings.json)
+  - Change the values according to your needs
+  - See next subsection
 
-# `.env`
+## Content of `settings.json`
 
-In your `Meelo` directory, copy this [`.env.example`](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/.env.example) as `.env` and fill the variables
-
-# `settings.json`
-
-In your `Meelo` folder, download and fill [this `settings.json` file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/settings.json)
-
-All fields are **required**
+All fields must be specified
 
 - `trackRegex`: Probably the most important setting for Meelo. This field takes an array of strings, each string being a Regular Expression string. The RegExp will be used to find the files to import (It will be matched against the **absolute path** of the file). As mentioned before, the path of the file can be used as a metadata source. Therefore, **the Regular Expression accepts groups to find metadata**:
   - `AlbumArtist`: The artist of the parent album.
@@ -43,11 +45,11 @@ All fields are **required**
     - `only`: If a field is missing from the primary metadata source, will not use the other method to get it.
     - `preferred`: If a field is missing from the primary metadata source, will try to use the other method to get it.
   - `useExternalProviderGenres`: Set to `true` if you want genres from external metadata providers to be used. These genres will be used alongside with embedded genres (if parsing embedded metadata is enabled)
-- `providers`: Please refer to [*Providers*](../providers)
+- `providers`: Please refer to [*Providers*](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Providers)
 - `compilations`:
   - `artists`: Optional field. If an album artist in this list, their albums will be considered to be compilation albums.
   - `useID3CompTag`: If true, use iTunes' non-standard ID3 tags for compilations.
 
 *Note*: The provided Regular Expression uses the iTunes file architecture.
 
-*Note*: Regular Expression must use the Golang Flavour.
+*Note*: Regular Expressions must use the Golang Flavour.
