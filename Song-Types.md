@@ -1,5 +1,3 @@
-# Song Types
-
 It is possible to filter songs based on their *type*. 
 
 ## Available Types
