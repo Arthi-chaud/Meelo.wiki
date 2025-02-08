@@ -9,3 +9,6 @@
   - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
   - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
   - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
+- Contributing
+  - [Need help / open an issue](https://github.com/Arthi-chaud/Meelo/wiki/Need-help-or-open-an-issue)
+  - [Developer's cheatsheet](https://github.com/Arthi-chaud/Meelo/wiki/Developer's-cheatsheet)
