@@ -34,7 +34,17 @@ Find some guidelines to write tests [here]
 
 ## Server
 
-You need to set up a database for the tests. Run the following command before you start working. It relies on Docker to set up a `postgres` container.
+You need to set some env variables and some Docker containers. 
+
+Create a `.env` file in the `server/` directory, with this content:
+```
+POSTGRES_USER=meelo
+POSTGRES_PASSWORD=meelo
+POSTGRES_DB=meelo
+DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@localhost:5432/${POSTGRES_DB}?schema=public
+```
+
+Run the following command once before you start working. It relies on Docker to set up a `postgres` container.
 
 ```
 yarn test:setup
