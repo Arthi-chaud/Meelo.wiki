@@ -32,6 +32,7 @@ All fields must be specified
   - `Album`: The name of the album of the material. This field will then be parsed to group related album releases.
   - `Year`: The Year of the release of the material
   - `Disc`: The Index of the disc the track is on.
+  - `DiscName`: The Name of the disc the track is on.
   - `Index`: The index of the track in a playlist/on a disc.
   - `Track`: The name of the track
   - `Genre`: The genre of the material
@@ -50,6 +51,7 @@ All fields must be specified
 - `compilations`:
   - `artists`: Optional field. If an album artist in this list, their albums will be considered to be compilation albums.
   - `useID3CompTag`: If true, use iTunes' non-standard ID3 tags for compilations.
+- `useEmbeddedThumbnails`: Optional field. If `true`, illustrations embedded in video files will be considered as thumbnails, not album artwork.
 
 *Note*: The provided Regular Expression uses the iTunes file architecture.
 
