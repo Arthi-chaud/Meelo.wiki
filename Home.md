@@ -1,4 +1,4 @@
-# <img alt="Icon" src="https://github.com/Arthi-chaud/Meelo/blob/main/front/public/banner1-black.png" width="150px">
+# <img alt="Icon" src="https://github.com/Arthi-chaud/Meelo/blob/main/front/public/banner1-white.png" width="150px">
 
 To get started, go over [here](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Requirements) to start the configuration of your server
  
