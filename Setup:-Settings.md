@@ -37,6 +37,7 @@ All fields must be specified
   - `Track`: The name of the track
   - `Genre`: The genre of the material
   - `BPM`: The BPM of the track
+  - `Label`: The label of the album/release
   - `DiscogsID`: The Discogs ID of the parent release. A Discogs ID should take the form of a digit-only string. This ID can be found in the URL of the release's Discogs page or in the top-right corner of that page (displayed as `[rXXXXXXXX]`)
   - *Note*: **If you do not use embedded data**, most regex groups are optional. Only `Track` and (`AlbumArtist` or `Artist`) are required for the file to be accepted by the scanner.
 - `metadata`: Configuration of the **metadata extraction** system:
