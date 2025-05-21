@@ -16,6 +16,7 @@ You need to download the following files:
 - [`.env`](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/.env.example)
   - Save it as `.env` in the same directory as the `docker-compose.yml` file 
   - Fill in the empty variables
+  - You can leave the `LASTFM_*` fields empty for now. Check out [this page](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Scrobblers-(Optional)) to learn how to connect scrobbling services
 - [`settings.json`](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/settings.json)
   - Change the values according to your needs
   - See next subsection
