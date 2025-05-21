@@ -5,6 +5,7 @@
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Providers)
   - [Start](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Start)
   - [Create a Library](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Create-Library)
+  - [Scrobblers (Optional)](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Scrobblers-(Optional))
 - Misc
   - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
   - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
