@@ -14,3 +14,4 @@
 - Contributing
   - [Need help / open an issue](https://github.com/Arthi-chaud/Meelo/wiki/Need-help-or-open-an-issue)
   - [Developer's cheatsheet](https://github.com/Arthi-chaud/Meelo/wiki/Developer's-cheatsheet)
+  - [Architecture](https://github.com/Arthi-chaud/Meelo/wiki/Architecture)
