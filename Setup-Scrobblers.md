@@ -1,4 +1,4 @@
-From v3.5.0 (or e3b030d6f2e425b02d268d415d9796ede6f70d6b), Meelo can push your play history to LastFM and ListenBrainz.
+From v3.5.0 (or [e3b030d](https://github.com/Arthi-chaud/Meelo/commit/e3b030d6f2e425b02d268d415d9796ede6f70d6b)), Meelo can push your play history to LastFM and ListenBrainz.
 Follow these instructions to set up either of these Scrobbling Services.
 
 # LastFM
