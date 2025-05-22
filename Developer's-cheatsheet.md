@@ -65,7 +65,7 @@ yarn test:teardown
 
 # Matcher
 
-Create a `.env file` and define the following variables (More info [here](https://github.com/Arthi-chaud/Meelo/blob/8ce73e99208d7068082511913b2819fce4d12b3a/matcher/README.md?plain=1#L15)):
+Create a `.env` file and define the following variables (More info [here](https://github.com/Arthi-chaud/Meelo/blob/8ce73e99208d7068082511913b2819fce4d12b3a/matcher/README.md?plain=1#L15)):
 - `GENIUS_ACCESS_TOKEN`
 - `DISCOGS_ACCESS_TOKEN`
 
