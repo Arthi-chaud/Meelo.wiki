@@ -37,5 +37,6 @@ Remember to restart your Meelo server to apply the changes.
 > [!CAUTION]
 > Be careful: In the settings' page, when a scrobbler button is red, your account is linked. Clicking it will unlink your scrobbler account.
 
+- We follow [LastFM's definition](https://www.last.fm/api/scrobbling#when-is-a-scrobble-a-scrobble) of a scrobble
 - Scrobbles are pushed every 5 minutes
 - When you connect a scrobbling service to your Meelo user account, **all your scrobbles from Meelo** will be pushed.
