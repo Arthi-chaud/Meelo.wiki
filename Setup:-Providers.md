@@ -1,8 +1,6 @@
 ## Enabling Providers
 
-In the `settings.json`, if the `provider` object does not contain a provider's settings, this provider will be disabled.
-
-Providers can also be disabled explicitly by setting the Provider's settings' field `enabled` at `false`. For example:
+In the `settings.json`, if the `provider` object does not contain a provider's settings, this provider will be disabled. For example:
 
 ```json
 // In settings.json
@@ -10,14 +8,11 @@ Providers can also be disabled explicitly by setting the Provider's settings' fi
   //... Other properties
   "providers": {
     "provider1": {}, // Provider 1 is enabled
-    // Provider 2 was not specified, it is therefore disabled
+    // 'provider 2' was not specified, it is therefore disabled
     "provider3": {
-      "enabled": true // Provider 3 is enabled
-    },
-    "provider4": {
-      "enabled": false, // Provider 4 is disabled
-      "apiKey": "" // Other property of provider 4
-    } 
+      // Provider 3 is enabled
+      "apiKey": "" // Other property of provider 3
+    }
   }
 }
 ```
