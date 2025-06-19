@@ -29,7 +29,7 @@ If a provider is disabled, no call to its service will be done.
 | MetaCritic    | `metacritic`  | None                                                                                       |                    |                     | x                 | x            |                  |             |                        |              |
 | Wikipedia     | `wikipedia`   | None                                                                                       | x                  |                     | x                 |              | x                |             |                        |              |
 | Discogs       | `discogs`     | `apiKey`: Access Token, you can get it [here](https://www.discogs.com/settings/developers) | x                  | x                   |                   |              |                  |             | x                      | x            |
-| LRCLib       | `lrclib`     |           |                  |                     |                   |              |                 | Synced            |                       |             |
+| LRCLib       | `lrclib`     | None      |                  |                     |                   |              |                 | Synced            |                       |             |
 
 **Warning**: Meelo heavily relies on Wikidata to optimize the metadata fetching. It is used if, and only if the MusicBrainz Provider is enabled. It is not possible to use one without the other. 
 
