@@ -1,5 +1,6 @@
 <div align="center" style="display: flex; justify-content: center; align-items: center;">
-  <img width="300" src="https://github.com/user-attachments/assets/ce3f66f2-fb15-464e-966d-cf9a52016935" />
+<img width="300" alt="3ee05d00-f8de-45d9-aa1f-2a0a9f877925" src="https://github.com/user-attachments/assets/c0d05fc1-7a0b-4918-92b7-22c2ffa6ca03" />
+
 </div>
 
 
