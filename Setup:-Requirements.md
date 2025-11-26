@@ -2,8 +2,8 @@ Meelo is easy to setup! But you'll need the following things before continuing.
 
 - Have you music library ready (see following subsection)
 - Know how `Docker` and `docker-compose` work
-- Know how to create a `.env` file
-- Know how to manipulate Regular Expressions (Especially the Golang flavor)
+- Know how to edit a `.env` file
+- Know how to manipulate Regular Expressions (Especially the Golang flavour)
 
 # Prepare your music library
 
