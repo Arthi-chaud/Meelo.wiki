@@ -1,9 +1,8 @@
 Don't feel like reading? Here's how to setup Meelo quickly.
 
-- Download [this `docker-compose` file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/docker-compose.prod.yml)
-- Download [this `nginx` configuration file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/nginx.conf.template)
-- Download and fill [this `.env` file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/.env.example)
-- Download and fill [this `settings.json` file](https://raw.githubusercontent.com/Arthi-chaud/Meelo/master/settings.json)
+- Download the files attached to [the latest release](https://github.com/Arthi-chaud/Meelo/releases) (ignore the `Source code` archives)
+- Rename `env.example` to `.env` and fill the missing values
+- Customize the [`settings.json`] if you need
 
 You should be ready to go! If something goes wrong, please take the time to read the `Setup` section of this documentation.
 
