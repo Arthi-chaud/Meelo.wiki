@@ -40,7 +40,7 @@ If the algorithm fails to find relevant keywords, it sets the album as a Studio 
 ### Using Providers
 
 In addition to the algorithm presented above, Meelo can external providers to resolve the type of an album.
-If the algorithm identified the album as a Studio or Live album, Meelo will use
+If (and only if) the algorithm identified the album as a Studio or Live album (see issue #1089), Meelo will use the external providers to verify the album's type (and set it accordingly).
 
 ## Setting Type Manually
 
