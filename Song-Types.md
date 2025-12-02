@@ -31,3 +31,9 @@ The detection algorithm is quite naive and leverages commonly-used keyword. For 
 - 'My Song (Instrumental Break Down Mix)' would be a Remix
 
 You can find the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L313)
+
+## Setting type manually
+
+Users with the admin role can manually set the type of a song. 
+
+To do so, open the song's context menu and tap 'Change Song Type'.
