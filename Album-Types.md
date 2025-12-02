@@ -1,40 +1,48 @@
-In Music Apps, we usually call any song container an *Album*. While this is technically incorrect, many music streaming services categorizes these *Albums* in sub-categories: Albums, Singles, Live, Compilations, etc.
+It is possible to categorise and filter albums by _type_
 
 ## Available Types
 
-Meelo supports this categorization, and the following album types:
+Meelo supports the following album types:
 
 - Studio Recording
   - What we would usually call *Albums*
 - Live Recording
 - Compilation
 - Single
+- EP
+  - A Single with many tracks or a mini-album
 - Soundtrack
 - Remix Album
-  - Collections that would mainly have remixes of songs by a single artist, while not being a Single
+  - Mainly contain remixes of songs by a single artist. Too large to be a single or an EP.
 - Video Album
-  - Any kind of collection that would only contain video tracks
+  - Contain video tracks
 
-## Type recognition
+## Automated type detection
 
-Meelo tries to be as independent of user interactions as possible. Therefore, type recognition is done automatically, when a new album is registered.
+### Using the album's name
 
-For now, Type recognition is solely based on the Album's title. Keywords to recognize an album's type were inspired by the way other music streaming services would categorize an album. Therefore, if your music collection's naming convention work a similar way to Spotify, Apple Music, ..., there might not be a lot to change if you want to fully enjoy this feature. However, if you consider that one of the following ways to recognize a type is incomplete or incorrect, feel free to [open an issue](https://github.com/Arthi-chaud/Meelo/issues).
+Meelo can automatically detect the type of albums based on their name.
 
-### Keywords
+The detection algorithm is quite naive and leverages commonly-used keyword. For example:
 
-| Album Type | Keywords |
-|---|---|
-| Studio Album | See note below |
-| Compilations | - `best of`<br>- `hits`<br>- `greatest hits`<br>- `singles`<br>- `collection`<br>+ See note below |
-| Live Recording | - '` tour`' (Notice the leading whitespace)<br>- `live from`<br>- `live at`<br>- `unplugged`<br>- `(live)` |
-| Single | - `- single`<br>- `- ep`<br>- `(remixes)` |
-| Video Album | - `music videos`<br>- `the video`<br>- `dvd` |
-| Remix Album | - `remix album`<br>- `mixes`<br>- `the remixes`<br>- `remixed`<br>- `remixes`<br>- `best mixes` |
-| Soundtrack | - `soundtrack`<br>- `from the motion picture`<br>- `music from and inspired by` |
+- `Live in Paris` would be detected as a Live album
+- `The Video Collection` would be detected as a Video album
+- `The Singles Collection` and `Greatest Hits` would be detected as Compilation albums
+- `Jump - Single` would be detected as a Single
+- `Good Girl Gone Bad (The Remixes)` would be detected as a Remix album
+- `Chaotic - EP` would be detected as an EP
 
-Notes:
+You can find the code for the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L485).
 
-- Keywords are case-insensitive.
-- Any album that would not fall into the other categories will be considered to be a Compilation IF the album is a 'compilation' album (see metadata)
-- Any album that would not fall into the other categories will be considered to be a Studio Recording
+
+If the algorithm fails to find relevant keywords, it sets the album as a Studio album.
+
+### Using providers
+
+In addition to the algorithm presented above, Meelo uses external providers to resolve the type of an album.
+
+## Setting type manually
+
+Users with the admin role can manually set the type of an album. 
+
+To do so, open the album's context menu and tap 'Change Album Type'.
