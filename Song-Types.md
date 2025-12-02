@@ -12,7 +12,7 @@ Meelo supports the following song types:
 - A Cappella
 - Edit
   - Of the original version.
-  - If the song is an edit of a remix, it will be categorized as 'Remix'
+  - If the song is an edit of a remix, it will be categorised as 'Remix'
 - Clean
 - Demo
 - Medley
@@ -28,9 +28,9 @@ The detection algorithm is quite naive and leverages commonly-used keyword. For 
 - `Hung Up (Live)` would be recognized as a Live rendition
 - `Let Down Your Guard (Rough Mix)` would be defined as Demo
 - `Toxic (Instrumental)` would be an Instrumental
-- 'Sound of the Underground (Instrumental Break Down Mix)` would be a Remix
+- `Sound of the Underground (Instrumental Break Down Mix)` would be a Remix
 
-You can find the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L313)
+You can find the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L313).
 
 ## Setting Type Manually
 
