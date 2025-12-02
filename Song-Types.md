@@ -24,11 +24,11 @@ Meelo can automatically detect the type of songs based on their name.
 
 The detection algorithm is quite naive and leverages commonly-used keyword. For example:
 
-- 'My Song (Remix)' would be typed as Remix
-- 'My Song (Live)' would be recognized as a Live rendition
-- 'My Song (Rough Mix)' would be defined as Demo
-- 'My Song (Instrumental Mix)' would be an Instrumental
-- 'My Song (Instrumental Break Down Mix)' would be a Remix
+- `Sorry (Remix)` would be typed as Remix
+- `Hung Up (Live)` would be recognized as a Live rendition
+- `Let Down Your Guard (Rough Mix)` would be defined as Demo
+- `Toxic (Instrumental)` would be an Instrumental
+- 'Sound of the Underground (Instrumental Break Down Mix)` would be a Remix
 
 You can find the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L313)
 
