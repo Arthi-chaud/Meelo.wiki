@@ -1,4 +1,3 @@
-## Enabling Providers
 
 In the `settings.json`, if the `provider` object does not contain a provider's settings, this provider will be disabled. For example:
 
