@@ -11,6 +11,8 @@
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
     - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
     - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
+  - Relations
+    - [Album B-Sides](https://github.com/Arthi-chaud/Meelo/wiki/Album-B%E2%80%90Sides)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
 - Contributing
