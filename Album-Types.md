@@ -17,9 +17,9 @@ Meelo supports the following album types:
 - Video Album
   - Contain video tracks
 
-## Automated type detection
+## Automated Type Detection
 
-### Using the album's name
+### Using the Album's Name
 
 Meelo can automatically detect the type of albums based on their name.
 
@@ -37,11 +37,12 @@ You can find the code for the detection algorithm [here](https://github.com/Arth
 
 If the algorithm fails to find relevant keywords, it sets the album as a Studio album.
 
-### Using providers
+### Using Providers
 
-In addition to the algorithm presented above, Meelo uses external providers to resolve the type of an album.
+In addition to the algorithm presented above, Meelo can external providers to resolve the type of an album.
+If the algorithm identified the album as a Studio or Live album, Meelo will use
 
-## Setting type manually
+## Setting Type Manually
 
 Users with the admin role can manually set the type of an album. 
 
