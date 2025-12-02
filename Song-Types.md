@@ -18,7 +18,7 @@ Meelo supports the following song types:
 - Medley
 - Non-Music (e.g. Interviews)
 
-## Automated Type recognition
+## Automated Type Recognition
 
 Meelo can automatically detect the type of songs based on their name.
 
@@ -32,7 +32,7 @@ The detection algorithm is quite naive and leverages commonly-used keyword. For 
 
 You can find the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L313)
 
-## Setting type manually
+## Setting Type Manually
 
 Users with the admin role can manually set the type of a song. 
 
