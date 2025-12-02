@@ -6,10 +6,11 @@
   - [Start](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Start)
   - [Create a Library](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Create-Library)
   - [Scrobblers (Optional)](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Scrobblers-(Optional))
-- Misc
-  - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
-  - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
-  - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
+- Features
+  - Metadata
+    - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
+    - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
+    - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
 - Contributing
   - [Need help / open an issue](https://github.com/Arthi-chaud/Meelo/wiki/Need-help-or-open-an-issue)
