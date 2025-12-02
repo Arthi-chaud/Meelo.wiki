@@ -1,4 +1,4 @@
-It is possible to filter songs based on their *type*. 
+It is possible to categorise and filter songs based on their *type*. 
 
 ## Available Types
 
@@ -18,12 +18,16 @@ Meelo supports the following song types:
 - Medley
 - Non-Music (e.g. Interviews)
 
-## Type recognition
+## Automated Type recognition
 
-Songs' type recognition is solely based on keywords present in their name. For example:
+Meelo can automatically detect the type of songs based on their name.
 
-- 'My Song (Remix)' would be typed as 'Remix'
+The detection algorithm is quite naive and leverages commonly-used keyword. For example:
+
+- 'My Song (Remix)' would be typed as Remix
 - 'My Song (Live)' would be recognized as a Live rendition
-- 'My Song (Rough Mix)' would be defined as 'Demo'
-- 'My Song (Instrumental Mix)' would be an 'Instrumental'
-- 'My Song (Instrumental Break Down Mix)' would be a 'Remix'
+- 'My Song (Rough Mix)' would be defined as Demo
+- 'My Song (Instrumental Mix)' would be an Instrumental
+- 'My Song (Instrumental Break Down Mix)' would be a Remix
+
+You can find the detection algorithm [here](https://github.com/Arthi-chaud/Meelo/blob/9ea445d4caff11fbe07ef7e0930e5a1fca84f121/server/src/parser/parser.service.ts#L313)
