@@ -10,6 +10,7 @@
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
     - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
+    - [Video Types](https://github.com/Arthi-chaud/Meelo/wiki/Video-Types)
     - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
     - [Bonus Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Bonus-Track-Tag)
     - [Mixed Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Mixed-Track-Tag)
