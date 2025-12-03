@@ -3,7 +3,10 @@
 
 </div>
 
+Welcome! In this wiki, you can find setup instructions as well as a detailed listing of Meelo's features. 
 
-To get started, go over [here](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Requirements) to start the configuration of your server
+➡️ To get started with the configuration of your server, go over [the Setup section](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Requirements).
  
-Don't have time or feeling like a pro already? We got you covered with this [TLDR](https://github.com/Arthi-chaud/Meelo/wiki/TLDR)
+⌛ Don't have time or feeling like a pro already? We got you covered with this [TLDR](https://github.com/Arthi-chaud/Meelo/wiki/TLDR)
+
+🙏 At any point, if you feel like this documentation is unclear, or if you find that it is outdated, please feel free to open an issue or a discussion!
