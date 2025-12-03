@@ -16,10 +16,11 @@
     - [Remastered Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Remastered-Track-Tag)
   - Relations
     - [Album B-Sides](https://github.com/Arthi-chaud/Meelo/wiki/Album-B%E2%80%90Sides)
+    - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
 - Contributing
   - [Need help / open an issue](https://github.com/Arthi-chaud/Meelo/wiki/Need-help-or-open-an-issue)
-  - [Developer's cheatsheet](https://github.com/Arthi-chaud/Meelo/wiki/Developer's-cheatsheet)
+  - [Developer's cheat sheet](https://github.com/Arthi-chaud/Meelo/wiki/Developer's-cheatsheet)
   - [Architecture](https://github.com/Arthi-chaud/Meelo/wiki/Architecture)
   - [Version Semantic](https://github.com/Arthi-chaud/Meelo/wiki/Version-Semantic)
