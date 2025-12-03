@@ -17,6 +17,7 @@
   - Relations
     - [Album B-Sides](https://github.com/Arthi-chaud/Meelo/wiki/Album-B%E2%80%90Sides)
     - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
+    - [Compilation-Exclusive Songs](https://github.com/Arthi-chaud/Meelo/wiki/Compilation%E2%80%90exclusive-songs)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
 - Contributing
