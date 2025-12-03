@@ -16,6 +16,7 @@
     - [Mixed Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Mixed-Track-Tag)
     - [Remastered Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Remastered-Track-Tag)
   - Relations
+    - [Albums & Releases](https://github.com/Arthi-chaud/Meelo/wiki/Albums-&-Releases)
     - [Album B-Sides](https://github.com/Arthi-chaud/Meelo/wiki/Album-B%E2%80%90Sides)
     - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
     - [Compilation-Exclusive Songs](https://github.com/Arthi-chaud/Meelo/wiki/Compilation%E2%80%90exclusive-songs)
