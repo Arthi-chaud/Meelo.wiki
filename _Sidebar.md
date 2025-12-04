@@ -23,6 +23,7 @@
     - [Album's Videos](https://github.com/Arthi-chaud/Meelo/wiki/Album's-Videos)
     - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
     - [Songs & Videos](https://github.com/Arthi-chaud/Meelo/wiki/Songs-&-Videos)
+    - [Song Groups & Versions](https://github.com/Arthi-chaud/Meelo/wiki/Song-Groups-&-Versions)
     - [Compilation-Exclusive Songs](https://github.com/Arthi-chaud/Meelo/wiki/Compilation%E2%80%90exclusive-songs)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
