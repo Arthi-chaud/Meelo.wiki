@@ -16,6 +16,7 @@
     - [Bonus Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Bonus-Track-Tag)
     - [Mixed Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Mixed-Track-Tag)
     - [Remastered Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Remastered-Track-Tag)
+    - [BPM](https://github.com/Arthi-chaud/Meelo/wiki/BPMs)
   - Relations
     - [Albums & Releases](https://github.com/Arthi-chaud/Meelo/wiki/Albums-&-Releases)
     - [Album B-Sides](https://github.com/Arthi-chaud/Meelo/wiki/Album-B%E2%80%90Sides)
