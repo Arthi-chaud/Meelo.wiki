@@ -8,12 +8,12 @@
   - [Scrobblers (Optional)](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Scrobblers-(Optional))
 - Features
   - [Artworks, Thumbnails & Avatars](https://github.com/Arthi-chaud/Meelo/wiki/Artworks,-Thumbnails-and-Avatars)
+  - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
     - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
     - [Video Types](https://github.com/Arthi-chaud/Meelo/wiki/Video-Types)
-    - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
     - [Bonus Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Bonus-Track-Tag)
     - [Mixed Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Mixed-Track-Tag)
     - [Remastered Track Tag](https://github.com/Arthi-chaud/Meelo/wiki/Remastered-Track-Tag)
