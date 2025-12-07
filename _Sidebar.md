@@ -29,6 +29,9 @@
     - [Songs & Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
     - [Song Groups & Versions](https://github.com/Arthi-chaud/Meelo/wiki/Song-Groups-&-Versions)
     - [Compilation-Exclusive Songs](https://github.com/Arthi-chaud/Meelo/wiki/Compilation%E2%80%90exclusive-songs)
+  - Administration
+    - [User Management](https://github.com/Arthi-chaud/Meelo/wiki/User-Management)
+    - [Refreshing Metadata](https://github.com/Arthi-chaud/Meelo/wiki/Refreshing-Metadata)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
 
 - Contributing
