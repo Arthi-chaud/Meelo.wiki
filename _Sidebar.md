@@ -10,6 +10,7 @@
   - [Artworks, Thumbnails & Avatars](https://github.com/Arthi-chaud/Meelo/wiki/Artworks,-Thumbnails-and-Avatars)
   - [Playlists](https://github.com/Arthi-chaud/Meelo/wiki/Playlists)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
+  - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
     - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
@@ -34,7 +35,6 @@
     - [Library Management](https://github.com/Arthi-chaud/Meelo/wiki/Library-Management)
     - [Tasks & Progress](https://github.com/Arthi-chaud/Meelo/wiki/Tasks-&-Progress)
     - [Refreshing Metadata](https://github.com/Arthi-chaud/Meelo/wiki/Refreshing-Metadata)
-  - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
 
 - Contributing
   - [Need help / open an issue](https://github.com/Arthi-chaud/Meelo/wiki/Need-help-or-open-an-issue)
