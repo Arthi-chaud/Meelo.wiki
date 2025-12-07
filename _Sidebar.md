@@ -8,7 +8,8 @@
   - [Scrobblers (Optional)](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Scrobblers-(Optional))
 - Features
   - [Artworks, Thumbnails & Avatars](https://github.com/Arthi-chaud/Meelo/wiki/Artworks,-Thumbnails-and-Avatars)
-  - [Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
+  - [Playlists](https://github.com/Arthi-chaud/Meelo/wiki/Playlists)
+
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
@@ -26,6 +27,7 @@
     - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
     - [Songs & Tracks](https://github.com/Arthi-chaud/Meelo/wiki/Songs-&-Tracks)
     - [Songs & Videos](https://github.com/Arthi-chaud/Meelo/wiki/Songs-&-Videos)
+    - [songs & Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
     - [Song Groups & Versions](https://github.com/Arthi-chaud/Meelo/wiki/Song-Groups-&-Versions)
     - [Compilation-Exclusive Songs](https://github.com/Arthi-chaud/Meelo/wiki/Compilation%E2%80%90exclusive-songs)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
