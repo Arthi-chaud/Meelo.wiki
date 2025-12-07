@@ -9,7 +9,6 @@
 - Features
   - [Artworks, Thumbnails & Avatars](https://github.com/Arthi-chaud/Meelo/wiki/Artworks,-Thumbnails-and-Avatars)
   - [Playlists](https://github.com/Arthi-chaud/Meelo/wiki/Playlists)
-
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
