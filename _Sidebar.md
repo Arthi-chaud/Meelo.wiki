@@ -10,6 +10,7 @@
   - [Artworks, Thumbnails & Avatars](https://github.com/Arthi-chaud/Meelo/wiki/Artworks,-Thumbnails-and-Avatars)
   - [Playlists](https://github.com/Arthi-chaud/Meelo/wiki/Playlists)
   - [Lyrics](https://github.com/Arthi-chaud/Meelo/wiki/Lyrics)
+  - [Genres](https://github.com/Arthi-chaud/Meelo/wiki/Genres)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
