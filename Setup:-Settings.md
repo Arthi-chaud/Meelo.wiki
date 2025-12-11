@@ -50,7 +50,7 @@ All fields must be specified
   - `useExternalProviderGenres`: Set to `true` if you want genres from external metadata providers to be used. These genres will be used alongside with embedded genres (if parsing embedded metadata is enabled)
 - `providers`: Please refer to [*Providers*](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Providers)
 - `compilations`:
-  - `artists`: Optional field. If an album artist in this list, their albums will be considered to be compilation albums.
+  - `artists`: Optional field. If an album artist in this list, their albums will be considered to be albums without album artists (e.g. `Various Artists`, `Compilation`, etc.).
   - `useID3CompTag`: If true, use iTunes' non-standard ID3 tags for compilations.
 - `useEmbeddedThumbnails`: Optional field. If `true`, illustrations embedded in video files will be considered as thumbnails, not album artwork.
 
