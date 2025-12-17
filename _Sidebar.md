@@ -13,6 +13,7 @@
   - [Extras](https://github.com/Arthi-chaud/Meelo/wiki/Extras)
   - [Genres](https://github.com/Arthi-chaud/Meelo/wiki/Genres)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
+  - [Sort Names](https://github.com/Arthi-chaud/Meelo/wiki/Sort-Names)
   - Metadata
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
     - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
