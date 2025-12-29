@@ -4,7 +4,7 @@ Meelo supports both plain and synced lyrics, and automatically extracts them fro
 
 On the web and mobile apps, lyrics can be viewed in two places:
 
-- The Song's page (accessible using the context menu)
+- The song's page (accessible using the context menu)
 - In the lyrics tab of the player
 
 ![synced](https://github.com/user-attachments/assets/f063ea0f-faf2-4920-ba4f-0a3a359042eb)
