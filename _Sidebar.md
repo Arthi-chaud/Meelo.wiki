@@ -39,6 +39,7 @@
     - [Library Management](https://github.com/Arthi-chaud/Meelo/wiki/Library-Management)
     - [Tasks & Progress](https://github.com/Arthi-chaud/Meelo/wiki/Tasks-&-Progress)
     - [Refreshing Metadata](https://github.com/Arthi-chaud/Meelo/wiki/Refreshing-Metadata)
+    - [Editing External Links](https://github.com/Arthi-chaud/Meelo/wiki/Editing-External-Links)
   - Misc
     - [Ignore Folders](https://github.com/Arthi-chaud/Meelo/wiki/Ignore-Folders)
 
