@@ -15,6 +15,7 @@
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Providers)
   - [Sort Names](https://github.com/Arthi-chaud/Meelo/wiki/Sort-Names)
   - Metadata
+    - [Release Dates](https://github.com/Arthi-chaud/Meelo/wiki/Release-Dates)
     - [Album Types](https://github.com/Arthi-chaud/Meelo/wiki/Album-Types)
     - [Song Types](https://github.com/Arthi-chaud/Meelo/wiki/Song-Types)
     - [Video Types](https://github.com/Arthi-chaud/Meelo/wiki/Video-Types)
