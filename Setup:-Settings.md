@@ -30,7 +30,8 @@ All fields must be specified
   - `Artist`: The artist of the track. If it is not present, it will use the `AlbumArtist` field.
   - `Release`: Usually no present in a standard file architecture; the name of the *release*. When it is not present, the `Album` field will be used.
   - `Album`: The name of the album of the material. This field will then be parsed to group related album releases.
-  - `Year`: The Year of the release of the material
+  - `Year`: The Year of the release the track belongs to
+  - `OriginalYear`: The Year of the album the tracks belongs to
   - `Disc`: The Index of the disc the track is on.
   - `DiscName`: The Name of the disc the track is on.
   - `Index`: The index of the track in a playlist/on a disc.
