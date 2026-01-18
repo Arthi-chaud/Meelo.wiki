@@ -4,7 +4,7 @@ To do so, on the web app, they can open a resource's context menu and tap the `R
 
 By default, refreshing **local metadata** will only be done for the files that changed since their registration. You can force the refresh to consider all related file by ticking the checkbox.
 
-When refreshing **external metadata**, by default, the refreshing process only relies on the known external links. You can ask to look for additional links by unticking the checkbox. However, this mean that all the external links will be recomputed and overwritten. When (and only if) the checkbox is unticked, it will use the embedded MBID to speed up the matching process. 
+When refreshing **external metadata**, by default, the refreshing process only relies on the known external links. You can ask to look for additional links by unticking the checkbox. However, this mean that all the external links will be recomputed and overwritten. When (and only if) the checkbox is unticked, it will use the embedded MBIDs to speed up the matching process. 
 
 <img height="300" src="https://github.com/user-attachments/assets/acc59878-9941-46ee-a0ad-b1163bcb9432" />
 
