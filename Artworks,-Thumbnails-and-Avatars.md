@@ -25,8 +25,8 @@ Albums/release artworks have to be sourced by the user but can be automatically 
 - a file named `cover.jpg` or `cover.jpeg` is in the same folder as the media file.
 
 The settings in `settings.json` must be tweaked to fit what work for you. 
-The `source` settings define where to look for metadata and illustrations. If set to `embedded`, it will use embedded illustrations; if it's set to `path`, it will look for `cover.jpg` files.
-For more flexibility, you can set `order` to `preferred` to `preferred` if you want to use embedded metadata still but look for `cover.jpg`.
+The `source` settings defines where to look for metadata and illustrations. If set to `embedded`, it will use embedded illustrations; if it's set to `path`, it will look for `cover.jpg` files.
+For more flexibility, you can set `order` to `preferred` to `preferred` if you want to use embedded metadata but still look for `cover.jpg`s.
 
 By default, video thumbnails are extracted automatically by looking for the first key-frame with a face in it. 
 Additionally, if the [`useEmbeddedThumbnails` setting](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Settings#content-of-settingsjson) is set to `true`, the embedded illustration will be used as a thumbnail instead.
