@@ -39,6 +39,10 @@ In this section, we list examples that would be successfully parsed by Meelo
   - Name: 'My Song'
   - Artist: 'A'
   - Featuring: 'B'
+- 'My Song' by 'A;B'
+  - Name: 'My Song'
+  - Artist: 'A'
+  - Featuring: 'B'
 
 ## Special Case: Artist is already known
 
