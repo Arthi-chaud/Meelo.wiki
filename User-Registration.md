@@ -1,4 +1,4 @@
-Unless it's the first account to be created, all new user accounts have to be manually enabled by a user with the admin role (through `/settings/users`).
+Unless it's the first account to be created, all new user accounts have to be manually enabled by a user with the admin role (through `/settings/users` on the web app).
 
 It is possible to disable the registration form by setting the `ENABLE_USER_REGISTRATION` environment variable to `0`.
 
