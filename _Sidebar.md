@@ -36,6 +36,7 @@
     - [Song Groups & Versions](https://github.com/Arthi-chaud/Meelo/wiki/Song-Groups-&-Versions)
     - [Compilation-Exclusive Songs](https://github.com/Arthi-chaud/Meelo/wiki/Compilation%E2%80%90exclusive-songs)
   - Administration
+    - [User Registration](https://github.com/Arthi-chaud/Meelo/wiki/User-Registration) 
     - [User Management](https://github.com/Arthi-chaud/Meelo/wiki/User-Management)
     - [Library Management](https://github.com/Arthi-chaud/Meelo/wiki/Library-Management)
     - [Tasks & Progress](https://github.com/Arthi-chaud/Meelo/wiki/Tasks-&-Progress)
