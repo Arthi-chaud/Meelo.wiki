@@ -4,7 +4,7 @@
   - [Settings](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Settings)
   - [Providers](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Providers)
   - [Start](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Start)
-  - [Create a Library](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Admin-Account---First-Library)
+  - [Create a Library](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Admin-Account-and-First-Library)
   - [Scrobblers (Optional)](https://github.com/Arthi-chaud/Meelo/wiki/Setup:-Scrobblers-(Optional))
 - Features
   - [Artworks, Thumbnails & Avatars](https://github.com/Arthi-chaud/Meelo/wiki/Artworks,-Thumbnails-and-Avatars)
