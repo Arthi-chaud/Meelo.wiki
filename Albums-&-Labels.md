@@ -1,8 +1,8 @@
-An album can be linked to a record label.
+A release can be linked to a record label. Albums can have multiple labels.
 
-An album's label is sourced from local metadata (it is planned to get it using external providers).
+A release's label is sourced from local metadata. On the other hand, album's labels are sourced from external providers.
 
-On the web and mobile app, the label of an album is shown below the tracklist.
+On the web and mobile app, the labels are listed below the release's tracklist.
 
 <img width="400" alt="Screenshot 2025-12-11 at 09 52 24" src="https://github.com/user-attachments/assets/a3387210-ed98-452f-917e-cf4e9b910e4d" />
 
