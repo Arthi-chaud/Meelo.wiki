@@ -11,3 +11,5 @@ The values of `TAG` can be one of the following:
 
 > [!WARNING]  
 > Always check for breaking changes on the release notes when upgrading !
+>
+> Also please note that it usually **won't be possible to downgrade** (e.g. from 3.10 to 3.9) because of the database migration system
