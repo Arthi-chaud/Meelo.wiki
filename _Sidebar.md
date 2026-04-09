@@ -46,6 +46,7 @@
     - [Editing External Links](https://github.com/Arthi-chaud/Meelo/wiki/Editing-External-Links)
   - Misc
     - [Ignore Folders](https://github.com/Arthi-chaud/Meelo/wiki/Ignore-Folders)
+    - [Anonymous Access](https://github.com/Arthi-chaud/Meelo/wiki/Anonymous-Access) 
 
 - Contributing
   - [Need help / open an issue](https://github.com/Arthi-chaud/Meelo/wiki/Need-help-or-open-an-issue)
