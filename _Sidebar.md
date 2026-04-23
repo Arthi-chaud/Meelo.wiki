@@ -30,6 +30,7 @@
     - [Album B-Sides](https://github.com/Arthi-chaud/Meelo/wiki/Album-B%E2%80%90Sides)
     - [Albums & Labels](https://github.com/Arthi-chaud/Meelo/wiki/Albums-&-Labels)
     - [Related Albums](https://github.com/Arthi-chaud/Meelo/wiki/Related-Albums)
+    - [Album Artists](https://github.com/Arthi-chaud/Meelo/wiki/Album-Artists) 
     - [Album's Videos](https://github.com/Arthi-chaud/Meelo/wiki/Album's-Videos)
     - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
     - [Songs & Tracks](https://github.com/Arthi-chaud/Meelo/wiki/Songs-&-Tracks)
