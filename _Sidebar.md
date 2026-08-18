@@ -33,6 +33,7 @@
     - [Album Artists](https://github.com/Arthi-chaud/Meelo/wiki/Album-Artists) 
     - [Album's Videos](https://github.com/Arthi-chaud/Meelo/wiki/Album's-Videos)
     - [Artist's Rare Songs](https://github.com/Arthi-chaud/Meelo/wiki/Artist's-Rare-Songs)
+    - [Artists, Labels & Areas](https://github.com/Arthi-chaud/Meelo/wiki/Artists,-Labels-&-Areas)
     - [Songs & Tracks](https://github.com/Arthi-chaud/Meelo/wiki/Songs-&-Tracks)
     - [Songs & Videos](https://github.com/Arthi-chaud/Meelo/wiki/Songs-&-Videos)
     - [Songs & Featuring Artists](https://github.com/Arthi-chaud/Meelo/wiki/Featuring-Artists)
