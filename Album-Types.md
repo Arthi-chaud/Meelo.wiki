@@ -16,6 +16,7 @@ Meelo supports the following album types:
   - Mainly contain remixes of songs by a single artist. Too large to be a single or an EP.
 - Video Album
   - Contain video tracks
+- DJ-Mix
 
 ## Automated Type Detection
 
