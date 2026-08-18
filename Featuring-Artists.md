@@ -15,7 +15,7 @@ In this section, we list examples that would be successfully parsed by Meelo
   - Name: 'My Song'
   - Artist: 'A'
   - Featuring: 'B'
-- 'My Song (Remix) [feat. B]' by 'A'
+- 'My Song (Remix) [ft. B]' by 'A'
   - Name: 'My Song (Remix)'
   - Artist: 'A'
   - Featuring: 'B'
